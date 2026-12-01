@@ -1,8 +1,8 @@
 {
-  "name": "adrianarmendarizky-ai-engineering-company-project-monorepo",
+  "name": "brasaland-backoffice-suite",
   "version": "1.0.0",
-  "description": "[![4Geeks Academy](https://img.shields.io/badge/4Geeks-Academy-blue)](https://4geeksacademy.com) [![AI Engineering](https://img.shields.io/badge/track-AI%20Engineering-green)](https://4geeksacademy.com/es/programas-de-carrera/ingenieria-ia)",
-  "main": "validation.js",
+  "description": "AI-powered operations suite for Brasaland, a fictional 14-restaurant grilled-food chain: a FastAPI backend, Next.js apps, and an AI support agent.",
+  "main": "src/index.ts",
   "directories": {
     "doc": "docs"
   },
@@ -13,16 +13,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/4GeeksAcademy/adrianarmendarizky-ai-engineering-company-project-monorepo.git"
+    "url": "git+https://github.com/AdrianArmendarizKY/brasaland-backoffice-suite.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/4GeeksAcademy/adrianarmendarizky-ai-engineering-company-project-monorepo/issues"
+    "url": "https://github.com/AdrianArmendarizKY/brasaland-backoffice-suite/issues"
   },
-  "homepage": "https://github.com/4GeeksAcademy/adrianarmendarizky-ai-engineering-company-project-monorepo#readme",
+  "homepage": "https://github.com/AdrianArmendarizKY/brasaland-backoffice-suite#readme",
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.0",
     "tailwindcss": "^4.3.0",

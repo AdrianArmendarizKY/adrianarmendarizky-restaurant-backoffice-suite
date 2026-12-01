@@ -9,7 +9,7 @@ this. Four jobs:
      is subscribed to that session RECEIVES them. Producer and consumers never
      touch each other, so two people watching the same chat see the same
      events, each exactly once. (In-memory, so one API process; the CONTEXT
-     says that is fine for this deliverable.)
+     says that is fine for this project.)
   2. Running a turn. The Manager support agent graph runs in a background
      thread with stream_mode="custom"; each piece of the answer becomes a
      token_chunk event with a rising sequence number.

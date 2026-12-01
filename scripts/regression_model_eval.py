@@ -21,7 +21,7 @@ is my own reasoning from the one relevant fact the doc does give
 (section 1: Felipe's ingredient purchasing and Lucia's meat-volume
 procurement both depend on this forecast, and meat is perishable) --
 not something quoted or paraphrased from the document. Worth flagging
-to your tech lead/instructor that the promised cost framing isn't
+to your tech lead that the promised cost framing isn't
 actually in this file.
 
 Usage:

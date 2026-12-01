@@ -100,6 +100,7 @@ mcps/                            MCP server with read-only incident and inventor
 scripts/                         Setup script for Codespaces, model training, exports
 src/                             Business-logic layer (types, collections, transformations)
 tests/pipelines/                 Agent, RAG, RFP and pipeline tests
+legacy-static-site/              First prototype: the static Brasa Points signup page
 ```
 
 ## More documentation

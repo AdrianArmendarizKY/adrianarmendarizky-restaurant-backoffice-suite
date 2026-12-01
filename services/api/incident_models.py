@@ -8,8 +8,8 @@ send in versus what they get back.
 
 Field names, category codes, branch codes, and status values below are
 copied verbatim from CONTEXT-brasaland.en (centralized).md -- don't rename
-any of them without checking that file first, since the grading rubric
-checks these values exactly.
+any of them without checking that file first, since other code depends
+on these exact values.
 """
 
 from datetime import datetime

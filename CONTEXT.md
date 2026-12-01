@@ -1,6 +1,6 @@
 # Welcome to Brasaland
 
-## AI Engineering · 4Geeks Academy — Company Briefing
+## Company Briefing
 
 ---
 
@@ -125,5 +125,5 @@ The AI challenges at Brasaland range from ingredient demand forecasting and menu
 
 ---
 
-_Internal document — 4Geeks Academy · AI Engineering Track_
+_Internal document — fictional company briefing for this project_
 _For exclusive use in programme project generation_

@@ -150,7 +150,7 @@ but the internal Resend-calling branch isn't, since that's infrastructure
 plumbing rather than authentication business logic and there's no network
 access to a real provider in this environment.
 
-## Deferred (extra credit, not part of this deliverable)
+## Deferred (not yet started)
 
 `API-042` (pytest tests for ≥2 non-auth backoffice endpoint groups) and
 `FE-019` (Jest tests for ≥3 frontend utility functions) are separate,

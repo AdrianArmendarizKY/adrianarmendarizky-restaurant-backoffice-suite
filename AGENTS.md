@@ -26,7 +26,7 @@ The agent must complete these ordered steps before any commit. If a step cannot 
 2. **Verify locally.** Run the relevant checks — type-check (`npx tsc --noEmit`) for TypeScript, and start the affected app (`npm run dev`) to confirm it builds without errors. Do not commit code that fails to compile or run.
 3. **Update the memory bank.** Reflect the change in `memory-bank/progress.md` (and `techContext.md` if a technical decision changed). An out-of-date memory bank is treated as a defect.
 4. **Review the diff.** Inspect `git status` and `git diff` to confirm only intended files are staged — no `node_modules`, no `.env.local`, no unrelated files.
-5. **Commit with a descriptive message** stating what changed and which milestone/area it belongs to.
+5. **Commit with a descriptive message** stating what changed and which area of the project it belongs to.
 
 ---
 
@@ -35,10 +35,10 @@ The agent must complete these ordered steps before any commit. If a step cannot 
 The agent may read these freely but must ask before changing them:
 
 - `CONTEXT.md` — the assigned company scenario (fixed input).
-- `src/**` — the Milestone 2 business-logic layer. It is imported by other code; changes risk breaking consumers. Modify only on explicit request.
+- `src/**` — the TypeScript business-logic layer. It is imported by other code; changes risk breaking consumers. Modify only on explicit request.
 - `.env.local` in any app — secrets/config; never commit and never edit blindly.
 - Any `package.json` / lockfile at the repo root — dependency and workspace changes can affect the whole monorepo.
-- Existing delivered apps under `uis/` (e.g. `talent-pipeline-tracker`) — do not alter previously graded work without confirmation.
+- Existing delivered apps under `uis/` (e.g. `talent-pipeline-tracker`) — do not alter previously completed work without confirmation.
 
 ---
 
