@@ -1,6 +1,8 @@
-# Brasaland Backoffice Suite
+# Restaurant Backoffice Suite
 
-The Brasaland Backoffice Suite is an AI-powered operations suite for Brasaland, a 14-restaurant grilled-food chain in Colombia and Florida. It is built as a monorepo with a FastAPI backend and a Next.js backoffice. It adds a document-grounded knowledge assistant, an RFP workflow with human approvals, and a revenue forecasting model, each answering a real request from a Brasaland team.
+The Restaurant Backoffice Suite is an AI-powered operations suite for restaurant chains. It is built as a monorepo with a FastAPI backend and a Next.js backoffice, and it adds a document-grounded knowledge assistant, an RFP workflow with human approvals, and a revenue forecasting model.
+
+This repository shows the suite working for a fictional client, Brasaland, a 14-restaurant grilled-food chain in Colombia and Florida. Each feature answers a request from one of Brasaland's teams, and the same structure can be adapted for other restaurant businesses.
 
 **Demo video and project files:** [Google Drive folder](https://drive.google.com/drive/folders/1I4Jo_frKXxJplf48SlcvDQJIQeeGYynz?usp=sharing)
 

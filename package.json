@@ -1,7 +1,7 @@
 {
-  "name": "brasaland-backoffice-suite",
+  "name": "restaurant-backoffice-suite",
   "version": "1.0.0",
-  "description": "AI-powered operations suite for Brasaland, a fictional 14-restaurant grilled-food chain: a FastAPI backend, Next.js apps, and an AI support agent.",
+  "description": "AI-powered operations suite for restaurant chains: a FastAPI backend, Next.js apps, and an AI support agent. Demoed with a fictional client, Brasaland.",
   "main": "src/index.ts",
   "directories": {
     "doc": "docs"
@@ -13,16 +13,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AdrianArmendarizKY/brasaland-backoffice-suite.git"
+    "url": "git+https://github.com/AdrianArmendarizKY/adrianarmendarizky-restaurant-backoffice-suite.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/AdrianArmendarizKY/brasaland-backoffice-suite/issues"
+    "url": "https://github.com/AdrianArmendarizKY/adrianarmendarizky-restaurant-backoffice-suite/issues"
   },
-  "homepage": "https://github.com/AdrianArmendarizKY/brasaland-backoffice-suite#readme",
+  "homepage": "https://github.com/AdrianArmendarizKY/adrianarmendarizky-restaurant-backoffice-suite#readme",
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.0",
     "tailwindcss": "^4.3.0",
