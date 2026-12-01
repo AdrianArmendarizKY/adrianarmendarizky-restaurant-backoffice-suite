@@ -56,7 +56,7 @@ together with the Kolmogorov-Smirnov (KS) statistic in this style of
 this script reports it as the KS statistic (the two-sample
 Kolmogorov-Smirnov test is sometimes literally written "K-S 2-sample,"
 which is likely where "K2" comes from). Worth confirming with your tech
-lead/instructor if that's not what was taught.
+lead if that's not the intended metric.
 
 Usage:
     uv run python scripts/sales_forecast_train.py
