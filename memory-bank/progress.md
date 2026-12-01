@@ -2,11 +2,11 @@
 
 _Update this file every time the project evolves: new decisions, completed features, problems encountered. A memory bank that is not kept current stops being useful within days._
 
-Last updated: 2026-10-20 (capstone submission).
+Last updated: 2026-12-01.
 
 ## Current state
 
-The Brasaland Backoffice Suite is complete. The 5-minute pitch video is recorded and delivered. The live defense is on Friday 2026-10-23.
+The suite is complete and demonstrated with the fictional Brasaland scenario. A 5-minute demo video is recorded.
 
 ## Completed
 
@@ -21,12 +21,12 @@ The Brasaland Backoffice Suite is complete. The 5-minute pitch video is recorded
 - **Real time:** live RFP notifications (SSE) and streaming chat (WebSocket).
 - **Security:** NIST secure-practices report and OWASP Top 10 audit (`docs/`).
 
-## Capstone work (branch `feature/capstone-final`)
+## Final demo preparation (branch `feature/capstone-final`)
 
 - Codespaces setup: `.devcontainer/`, `scripts/codespace-up.sh`, two `.dockerignore` files, `docker-compose.yml` changes.
 - Backoffice: RFP file-input styling, dashboard key-metric cards (Menu items card replaced by Total revenue, "out of N locations").
 - `src/types/models.ts`: sample data expanded (14 locations, 58 sales) for the demo.
-- Root `README.md` rewritten for the Brasaland Backoffice Suite, with the demo video folder link.
+- Root `README.md` rewritten, with the demo video folder link.
 - Reporting demo rows were inserted directly into the database (not in git).
 
 ## Known limits and watch-items
@@ -36,9 +36,7 @@ The Brasaland Backoffice Suite is complete. The 5-minute pitch video is recorded
 - The input guard is a blocklist (English and Spanish); a new phrasing could slip past it. The relevance cutoff (0.27) was measured on 10 questions.
 - The Reporting pipeline only maps locations 1 (Colombia) and 8 (USA). Re-running it for a week overwrites rows for the same location and week.
 - The RFP workflow never invents prices and does not check venue capacity.
-- Root `node_modules/` is tracked in git. It should be removed from tracking and added to `.gitignore`.
 
 ## Next steps
 
-- Live defense on Friday 2026-10-23.
 - Proposed, not built: supplier-ordering assistant, matching each RFP to a location by capacity and date, holiday signals and per-location ingredient forecasts.
